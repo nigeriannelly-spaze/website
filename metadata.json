@@ -1,0 +1,7 @@
+{
+  "name": "NigerianNelly Shoes",
+  "description": "Premium Lagos-based shoe vendor offering affordable sneakers, formal shoes, and sandals with authentic Naija vibes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
