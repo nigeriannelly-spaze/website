@@ -63,7 +63,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm font-black uppercase tracking-widest text-gray-400 mb-1">Call Us</h4>
-                  <p className="text-xl font-bold text-gray-900">+234 800 NELLY SHOES</p>
+                  <p className="text-xl font-bold text-gray-900">+234 814 016 8920</p>
                 </div>
               </div>
               <div className="flex items-start space-x-6 group">
@@ -72,7 +72,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm font-black uppercase tracking-widest text-gray-400 mb-1">WhatsApp</h4>
-                  <p className="text-xl font-bold text-gray-900">+234 800 000 0000</p>
+                  <p className="text-xl font-bold text-gray-900">+234 814 016 8920</p>
                 </div>
               </div>
               <div className="flex items-start space-x-6 group">
@@ -81,7 +81,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm font-black uppercase tracking-widest text-gray-400 mb-1">Email Us</h4>
-                  <p className="text-xl font-bold text-gray-900">hello@nigeriannelly.com</p>
+                  <p className="text-xl font-bold text-gray-900">nigeriannelly@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-start space-x-6 group">
@@ -91,6 +91,15 @@ export function Contact() {
                 <div>
                   <h4 className="text-sm font-black uppercase tracking-widest text-gray-400 mb-1">Visit Us</h4>
                   <p className="text-xl font-bold text-gray-900">123 Shoe Lane, Ikeja, Lagos, Nigeria</p>
+                </div>
+              </div>
+              <div className="flex items-start space-x-6 group">
+                <div className="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center text-green-800 group-hover:bg-green-800 group-hover:text-white transition-colors">
+                  <div className="w-6 h-6 flex items-center justify-center bg-green-800 rounded-full text-white text-[10px] font-bold group-hover:bg-white group-hover:text-green-800 transition-colors">W</div>
+                </div>
+                <div>
+                  <h4 className="text-sm font-black uppercase tracking-widest text-gray-400 mb-1">Website</h4>
+                  <a href="https://www.nigeriannelly.com" target="_blank" rel="noopener noreferrer" className="text-xl font-bold text-gray-900 hover:text-green-800 transition-colors">www.nigeriannelly.com</a>
                 </div>
               </div>
             </div>

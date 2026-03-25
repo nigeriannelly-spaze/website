@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ShoppingBag, Menu, X, Instagram, Facebook, Twitter, Phone } from "lucide-react";
+import { ShoppingBag, Menu, X, Instagram, Facebook, Twitter, Phone, Mail } from "lucide-react";
 import { useCart } from "../context/CartContext";
 import { cn } from "../lib/utils";
 import { motion, AnimatePresence } from "motion/react";
@@ -146,11 +146,19 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <ul className="space-y-4 text-sm text-gray-400">
                 <li className="flex items-center space-x-3">
                   <Phone className="w-4 h-4 text-green-400" />
-                  <span>+234 800 NELLY SHOES</span>
+                  <span>+234 814 016 8920</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <div className="w-4 h-4 flex items-center justify-center bg-green-400 rounded-full text-black text-[10px] font-bold">W</div>
-                  <span>Chat on WhatsApp</span>
+                  <a href="https://wa.me/2348140168920" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Chat on WhatsApp</a>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <Mail className="w-4 h-4 text-green-400" />
+                  <a href="mailto:nigeriannelly@gmail.com" className="hover:text-white transition-colors">nigeriannelly@gmail.com</a>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <div className="w-4 h-4 flex items-center justify-center bg-green-400 rounded-full text-black text-[10px] font-bold">W</div>
+                  <a href="https://www.nigeriannelly.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">www.nigeriannelly.com</a>
                 </li>
                 <li>Lagos, Nigeria</li>
               </ul>
@@ -165,7 +173,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/2348000000000"
+        href="https://wa.me/2348140168920"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-transform hover:scale-110 active:scale-95"
